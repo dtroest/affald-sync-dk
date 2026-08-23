@@ -1,0 +1,17 @@
+{
+  "_comment": "Copy to config.json. ha_token = HA long-lived access token (Profile -> Security). google_credentials_file = JSON with client_id/client_secret/refresh_token for a Google OAuth app with Calendar scope.",
+  "ha_url": "http://homeassistant.local:8123",
+  "ha_token": "YOUR_HA_LONG_LIVED_TOKEN",
+  "google_credentials_file": "/path/to/google_credentials.json",
+  "timezone": "Europe/Copenhagen",
+  "event_prefix": "Affald:",
+  "event_color_id": "8",
+  "sensors": {
+    "sensor.affalddk_your_address_rest_madaffald": "Affald: Rest- & madaffald",
+    "sensor.affalddk_your_address_papir_plast": "Affald: Papir & Plast",
+    "sensor.affalddk_your_address_metal_glas": "Affald: Metal & Glas",
+    "sensor.affalddk_your_address_pap": "Affald: Pap",
+    "sensor.affalddk_your_address_farligt_affald": "Affald: Farligt affald",
+    "sensor.affalddk_your_address_storskrald": "Affald: Storskrald"
+  }
+}

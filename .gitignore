@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local config & secrets — never commit these
+config.json
+google_credentials.json
+.env
